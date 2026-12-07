@@ -11,6 +11,7 @@ Course materials. The PDFs are in Polish.
 | [Lecture 3](wyklady/wyklad3.pdf) | `while` and `repeat-while` loops |
 | [Lecture 4](wyklady/wyklad4.pdf) | `for-in` loops and random numbers |
 | [Lecture 5](wyklady/wyklad5.pdf) | collections: arrays, sets and dictionaries |
+| [Lecture 6](wyklady/wyklad6.pdf) | functions and error handling |
 
 ## Example project
 
